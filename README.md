@@ -2,7 +2,7 @@
 
 Two small command-line scripts for an iPod (built for an iPod nano 5G on Linux):
 
-- `move_songs.py` — add songs to the iPod and keep the games and auth file safe. (I used the [Ipod Click Wheel Game Preservation Project](https://github.com/Olsro/ipodclickwheelgamespreservationproject/releases))
+- `move_songs.py` — add songs to the iPod and keep the games and auth file safe. (I use the [Ipod Click Wheel Game Preservation Project](https://github.com/Olsro/ipodclickwheelgamespreservationproject/releases))
 - `phase.py` — make the Phase game find your songs.
 
 Both scripts work the same way:
